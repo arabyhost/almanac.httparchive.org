@@ -1,0 +1,2636 @@
+Installing and testing python environment
+Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (26.3.1)
+Collecting flask==3.1.3 (from -r requirements.txt (line 1))
+  Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting flask-talisman==1.1.0 (from -r requirements.txt (line 2))
+  Downloading flask_talisman-1.1.0-py2.py3-none-any.whl.metadata (18 kB)
+Collecting gunicorn==26.2.0 (from -r requirements.txt (line 3))
+  Downloading gunicorn-26.2.0-py3-none-any.whl.metadata (5.5 kB)
+Collecting pytest==9.1.1 (from -r requirements.txt (line 4))
+  Downloading pytest-9.1.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting pytest-watch==4.2.0 (from -r requirements.txt (line 5))
+  Downloading pytest-watch-4.2.0.tar.gz (16 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting pytest-cov==7.1.0 (from -r requirements.txt (line 6))
+  Downloading pytest_cov-7.1.0-py3-none-any.whl.metadata (32 kB)
+Collecting sqlfluff==4.4.0 (from -r requirements.txt (line 7))
+  Downloading sqlfluff-4.4.0-py3-none-any.whl.metadata (13 kB)
+Collecting blinker>=1.9.0 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting click>=8.1.3 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting itsdangerous>=2.2.0 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting jinja2>=3.1.2 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting markupsafe>=2.1.1 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting werkzeug>=3.1.0 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Collecting iniconfig>=1.0.1 (from pytest==9.1.1->-r requirements.txt (line 4))
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=22 (from pytest==9.1.1->-r requirements.txt (line 4))
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.5 (from pytest==9.1.1->-r requirements.txt (line 4))
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.7.2 (from pytest==9.1.1->-r requirements.txt (line 4))
+  Downloading pygments-2.21.1-py3-none-any.whl.metadata (2.5 kB)
+Collecting docopt>=0.4.0 (from pytest-watch==4.2.0->-r requirements.txt (line 5))
+  Downloading docopt-0.6.2.tar.gz (25 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting colorama>=0.3.3 (from pytest-watch==4.2.0->-r requirements.txt (line 5))
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting watchdog>=0.6.0 (from pytest-watch==4.2.0->-r requirements.txt (line 5))
+  Downloading watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl.metadata (69 kB)
+Collecting coverage>=7.10.6 (from coverage[toml]>=7.10.6->pytest-cov==7.1.0->-r requirements.txt (line 6))
+  Downloading coverage-7.18.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.3 kB)
+Collecting platformdirs (from sqlfluff==4.4.0->-r requirements.txt (line 7))
+  Downloading platformdirs-4.16.0-py3-none-any.whl.metadata (5.7 kB)
+Collecting chardet (from sqlfluff==4.4.0->-r requirements.txt (line 7))
+  Downloading chardet-7.8.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (10 kB)
+Collecting click>=8.1.3 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading click-8.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting diff-cover>=2.5.0 (from sqlfluff==4.4.0->-r requirements.txt (line 7))
+  Downloading diff_cover-12.0.0-py3-none-any.whl.metadata (22 kB)
+Collecting pathspec (from sqlfluff==4.4.0->-r requirements.txt (line 7))
+  Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+Collecting pyyaml>=5.1 (from sqlfluff==4.4.0->-r requirements.txt (line 7))
+  Downloading pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+Collecting regex (from sqlfluff==4.4.0->-r requirements.txt (line 7))
+  Downloading regex-2026.12.23-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (42 kB)
+Collecting tblib (from sqlfluff==4.4.0->-r requirements.txt (line 7))
+  Downloading tblib-3.2.2-py3-none-any.whl.metadata (27 kB)
+Collecting tqdm (from sqlfluff==4.4.0->-r requirements.txt (line 7))
+  Downloading tqdm-4.70.2-py3-none-any.whl.metadata (57 kB)
+Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+Downloading flask_talisman-1.1.0-py2.py3-none-any.whl (18 kB)
+Downloading gunicorn-26.2.0-py3-none-any.whl (228 kB)
+Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+Downloading pytest_cov-7.1.0-py3-none-any.whl (22 kB)
+Downloading sqlfluff-4.4.0-py3-none-any.whl (1.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 117.5 MB/s  0:00:00
+Downloading click-8.4.2-py3-none-any.whl (119 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading coverage-7.18.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (266 kB)
+Downloading diff_cover-12.0.0-py3-none-any.whl (64 kB)
+Downloading pygments-2.21.1-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 51.3 MB/s  0:00:00
+Downloading chardet-7.8.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 157.2 MB/s  0:00:00
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (848 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 848.8/848.8 kB 192.6 MB/s  0:00:00
+Downloading watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl (116 kB)
+Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+Downloading platformdirs-4.16.0-py3-none-any.whl (95 kB)
+Downloading regex-2026.12.23-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (835 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 835.3/835.3 kB 211.9 MB/s  0:00:00
+Downloading tblib-3.2.2-py3-none-any.whl (12 kB)
+Downloading tqdm-4.70.2-py3-none-any.whl (80 kB)
+Building wheels for collected packages: pytest-watch, docopt
+  Building wheel for pytest-watch (pyproject.toml): started
+  Building wheel for pytest-watch (pyproject.toml): finished with status 'done'
+  Created wheel for pytest-watch: filename=pytest_watch-4.2.0-py3-none-any.whl size=13369 sha256=7e0d7ac29122d081502c4151a86618b2885d70fb486800319f8c42cc28e0ba2f
+  Stored in directory: /home/runner/.cache/pip/wheels/f0/74/c6/498f829d5367c7773b9ec3a57cd19e14d5535752d5b5546c79
+  Building wheel for docopt (pyproject.toml): started
+  Building wheel for docopt (pyproject.toml): finished with status 'done'
+  Created wheel for docopt: filename=docopt-0.6.2-py2.py3-none-any.whl size=13781 sha256=16430cd933071a057ab1e62ebb0ff77a1a074d5df06afcbe91b339e2a79b632c
+  Stored in directory: /home/runner/.cache/pip/wheels/1a/bf/a1/4cee4f7678c68c5875ca89eaccf460593539805c3906722228
+Successfully built pytest-watch docopt
+Installing collected packages: flask-talisman, docopt, watchdog, tqdm, tblib, regex, pyyaml, pygments, pluggy, platformdirs, pathspec, packaging, markupsafe, itsdangerous, iniconfig, gunicorn, coverage, colorama, click, chardet, blinker, werkzeug, pytest, jinja2, pytest-watch, pytest-cov, flask, diff-cover, sqlfluff
+
+Successfully installed blinker-1.9.0 chardet-7.8.0 click-8.4.2 colorama-0.4.6 coverage-7.18.0 diff-cover-12.0.0 docopt-0.6.2 flask-3.1.3 flask-talisman-1.1.0 gunicorn-26.2.0 iniconfig-2.3.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 packaging-26.4 pathspec-1.1.1 platformdirs-4.16.0 pluggy-1.7.0 pygments-2.21.1 pytest-9.1.1 pytest-cov-7.1.0 pytest-watch-4.2.0 pyyaml-6.0.5 regex-2026.12.23 sqlfluff-4.4.0 tblib-3.2.2 tqdm-4.70.2 watchdog-7.1.1 werkzeug-3.1.9
+Starting website in background mode for tests
+ * Serving Flask app 'server'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.1.0.36:8080
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+2769
+Installing node modules
+
+added 90 packages, and audited 91 packages in 6s
+
+22 packages are looking for funding
+  run `npm fund` for details
+
+3 vulnerabilities (1 moderate, 2 high)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   puppeteer@25.16.0 (postinstall: node install.mjs)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+Building website
+
+> almanac.httparchive.org@0.0.1 generate
+> node ./tools/generate
+
+
+ Generating chapter: ar, 2025, ecommerce
+ - Output file size: 59.6 KB
+
+ Generating chapter: en, 2020, accessibility
+ - Output file size: 68.1 KB
+
+ Generating chapter: en, 2020, caching
+ - Output file size: 85.1 KB
+
+ Generating chapter: en, 2020, capabilities
+ - Output file size: 46.7 KB
+
+ Generating chapter: en, 2020, cms
+ - Output file size: 45.8 KB
+
+ Generating chapter: en, 2020, compression
+ - Output file size: 22.8 KB
+
+ Generating chapter: en, 2020, css
+ - Output file size: 187.4 KB
+
+ Generating chapter: en, 2020, ecommerce
+ - Output file size: 56.6 KB
+
+ Generating chapter: en, 2020, fonts
+ - Output file size: 46.8 KB
+
+ Generating chapter: en, 2020, http
+ - Output file size: 67.4 KB
+
+ Generating chapter: en, 2020, jamstack
+ - Output file size: 31.1 KB
+
+ Generating chapter: en, 2020, javascript
+ - Output file size: 61.4 KB
+
+ Generating chapter: en, 2020, markup
+ - Output file size: 85.1 KB
+
+ Generating chapter: en, 2020, media
+ - Output file size: 58.4 KB
+
+ Generating chapter: en, 2020, mobile-web
+ - Output file size: 40.9 KB
+
+ Generating chapter: en, 2020, page-weight
+ - Output file size: 20.5 KB
+
+ Generating chapter: en, 2020, performance
+ - Output file size: 44.9 KB
+
+ Generating chapter: en, 2020, privacy
+ - Output file size: 22.3 KB
+
+ Generating chapter: en, 2020, pwa
+ - Output file size: 37.3 KB
+
+ Generating chapter: en, 2020, resource-hints
+ - Output file size: 48.5 KB
+
+ Generating chapter: en, 2020, security
+ - Output file size: 105.0 KB
+
+ Generating chapter: en, 2020, seo
+ - Output file size: 100.7 KB
+
+ Generating chapter: en, 2020, third-parties
+ - Output file size: 30.3 KB
+
+ Generating chapter: en, 2019, accessibility
+ - Output file size: 47.0 KB
+
+ Generating chapter: en, 2019, caching
+ - Output file size: 54.1 KB
+
+ Generating chapter: en, 2019, cdn
+ - Output file size: 82.2 KB
+
+ Generating chapter: en, 2019, cms
+ - Output file size: 52.5 KB
+
+ Generating chapter: en, 2019, compression
+ - Output file size: 30.4 KB
+
+ Generating chapter: en, 2019, ecommerce
+ - Output file size: 44.3 KB
+
+ Generating chapter: en, 2019, css
+ - Output file size: 60.1 KB
+
+ Generating chapter: en, 2019, http
+ - Output file size: 59.0 KB
+
+ Generating chapter: en, 2019, fonts
+ - Output file size: 42.6 KB
+
+ Generating chapter: en, 2019, javascript
+ - Output file size: 35.8 KB
+
+ Generating chapter: en, 2019, markup
+ - Output file size: 34.6 KB
+
+ Generating chapter: en, 2019, media
+ - Output file size: 51.4 KB
+
+ Generating chapter: en, 2019, mobile-web
+ - Output file size: 35.4 KB
+
+ Generating chapter: en, 2019, page-weight
+ - Output file size: 38.4 KB
+
+ Generating chapter: en, 2019, performance
+ - Output file size: 33.6 KB
+
+ Generating chapter: en, 2019, pwa
+ - Output file size: 24.9 KB
+
+ Generating chapter: en, 2019, security
+ - Output file size: 69.9 KB
+
+ Generating chapter: en, 2019, resource-hints
+ - Output file size: 21.6 KB
+
+ Generating chapter: en, 2019, seo
+ - Output file size: 44.1 KB
+
+ Generating chapter: en, 2019, third-parties
+ - Output file size: 33.5 KB
+
+ Generating chapter: en, 2022, capabilities
+ - Output file size: 35.1 KB
+
+ Generating chapter: en, 2022, accessibility
+ - Output file size: 88.0 KB
+
+ Generating chapter: en, 2022, cdn
+ - Output file size: 38.9 KB
+
+ Generating chapter: en, 2022, cms
+ - Output file size: 59.0 KB
+
+ Generating chapter: en, 2022, fonts
+ - Output file size: 78.5 KB
+
+ Generating chapter: en, 2022, css
+ - Output file size: 115.0 KB
+
+ Generating chapter: en, 2022, http
+ - Output file size: 30.5 KB
+
+ Generating chapter: en, 2022, interoperability
+ - Output file size: 43.2 KB
+
+ Generating chapter: en, 2022, jamstack
+ - Output file size: 42.3 KB
+
+ Generating chapter: en, 2022, javascript
+ - Output file size: 99.0 KB
+
+ Generating chapter: en, 2022, markup
+ - Output file size: 38.5 KB
+
+ Generating chapter: en, 2022, media
+ - Output file size: 75.7 KB
+
+ Generating chapter: en, 2022, mobile-web
+ - Output file size: 59.6 KB
+
+ Generating chapter: en, 2022, page-weight
+ - Output file size: 40.1 KB
+
+ Generating chapter: en, 2022, performance
+ - Output file size: 97.5 KB
+
+ Generating chapter: en, 2022, privacy
+ - Output file size: 60.9 KB
+
+ Generating chapter: en, 2022, pwa
+ - Output file size: 52.2 KB
+
+ Generating chapter: en, 2022, security
+ - Output file size: 105.9 KB
+
+ Generating chapter: en, 2022, seo
+ - Output file size: 72.0 KB
+
+ Generating chapter: en, 2022, structured-data
+ - Output file size: 73.4 KB
+
+ Generating chapter: en, 2022, sustainability
+ - Output file size: 100.3 KB
+
+ Generating chapter: en, 2022, third-parties
+ - Output file size: 47.7 KB
+
+ Generating chapter: en, 2022, webassembly
+ - Output file size: 20.9 KB
+
+ Generating chapter: en, 2021, accessibility
+ - Output file size: 107.1 KB
+
+ Generating chapter: en, 2021, caching
+ - Output file size: 44.2 KB
+
+ Generating chapter: en, 2021, capabilities
+ - Output file size: 46.3 KB
+
+ Generating chapter: en, 2021, cdn
+ - Output file size: 37.7 KB
+
+ Generating chapter: en, 2021, cms
+ - Output file size: 55.0 KB
+
+ Generating chapter: en, 2021, compression
+ - Output file size: 27.5 KB
+
+ Generating chapter: en, 2021, css
+ - Output file size: 131.1 KB
+
+ Generating chapter: en, 2021, ecommerce
+ - Output file size: 84.7 KB
+
+ Generating chapter: en, 2021, http
+ - Output file size: 66.4 KB
+
+ Generating chapter: en, 2021, jamstack
+ - Output file size: 45.7 KB
+
+ Generating chapter: en, 2021, javascript
+ - Output file size: 65.9 KB
+
+ Generating chapter: en, 2021, markup
+ - Output file size: 69.7 KB
+
+ Generating chapter: en, 2021, media
+ - Output file size: 84.2 KB
+
+ Generating chapter: en, 2021, mobile-web
+ - Output file size: 88.2 KB
+
+ Generating chapter: en, 2021, page-weight
+ - Output file size: 26.0 KB
+
+ Generating chapter: en, 2021, performance
+ - Output file size: 49.1 KB
+
+ Generating chapter: en, 2021, privacy
+ - Output file size: 71.9 KB
+
+ Generating chapter: en, 2021, pwa
+ - Output file size: 72.9 KB
+
+ Generating chapter: en, 2021, resource-hints
+ - Output file size: 62.1 KB
+
+ Generating chapter: en, 2021, security
+ - Output file size: 103.9 KB
+
+ Generating chapter: en, 2021, seo
+ - Output file size: 64.2 KB
+
+ Generating chapter: en, 2021, structured-data
+ - Output file size: 60.7 KB
+
+ Generating chapter: en, 2021, third-parties
+ - Output file size: 63.8 KB
+
+ Generating chapter: en, 2021, webassembly
+ - Output file size: 48.0 KB
+
+ Generating chapter: en, 2024, accessibility
+ - Output file size: 113.1 KB
+
+ Generating chapter: en, 2024, cdn
+ - Output file size: 44.4 KB
+
+ Generating chapter: en, 2024, cms
+ - Output file size: 74.4 KB
+
+ Generating chapter: en, 2024, cookies
+ - Output file size: 72.7 KB
+
+ Generating chapter: en, 2024, ecommerce
+ - Output file size: 35.2 KB
+
+ Generating chapter: en, 2024, fonts
+ - Output file size: 126.7 KB
+
+ Generating chapter: en, 2024, http
+ - Output file size: 77.4 KB
+
+ Generating chapter: en, 2024, javascript
+ - Output file size: 76.4 KB
+
+ Generating chapter: en, 2024, jamstack
+ - Output file size: 36.2 KB
+
+ Generating chapter: en, 2024, markup
+ - Output file size: 56.4 KB
+
+ Generating chapter: en, 2024, media
+ - Output file size: 71.8 KB
+
+ Generating chapter: en, 2024, page-weight
+ - Output file size: 80.3 KB
+
+ Generating chapter: en, 2024, performance
+ - Output file size: 85.5 KB
+
+ Generating chapter: en, 2024, privacy
+ - Output file size: 72.0 KB
+
+ Generating chapter: en, 2024, security
+ - Output file size: 147.0 KB
+
+ Generating chapter: en, 2024, seo
+ - Output file size: 130.2 KB
+
+ Generating chapter: en, 2024, structured-data
+ - Output file size: 88.1 KB
+
+ Generating chapter: en, 2024, sustainability
+ - Output file size: 165.3 KB
+
+ Generating chapter: en, 2024, third-parties
+ - Output file size: 22.2 KB
+
+ Generating chapter: en, 2025, accessibility
+ - Output file size: 122.3 KB
+
+ Generating chapter: en, 2025, capabilities
+ - Output file size: 30.5 KB
+
+ Generating chapter: en, 2025, cdn
+ - Output file size: 60.6 KB
+
+ Generating chapter: en, 2025, cms
+ - Output file size: 69.2 KB
+
+ Generating chapter: en, 2025, cookies
+ - Output file size: 53.0 KB
+
+ Generating chapter: en, 2025, css
+
+ Generating chapter: en, 2025, ecommerce
+ - Output file size: 46.4 KB
+
+ Generating chapter: en, 2025, generative-ai
+ - Output file size: 52.8 KB
+
+ Generating chapter: en, 2025, fonts
+ - Output file size: 116.8 KB
+
+ Generating chapter: en, 2025, page-weight
+ - Output file size: 143.5 KB
+
+ Generating chapter: en, 2025, performance
+ - Output file size: 78.6 KB
+
+ Generating chapter: en, 2025, privacy
+ - Output file size: 43.5 KB
+
+ Generating chapter: en, 2025, pwa
+ - Output file size: 35.9 KB
+
+ Generating chapter: en, 2025, seo
+ - Output file size: 140.6 KB
+
+ Generating chapter: en, 2025, security
+ - Output file size: 156.9 KB
+
+ Generating chapter: en, 2025, structured-data
+
+ Generating chapter: en, 2025, third-parties
+ - Output file size: 26.6 KB
+
+ Generating chapter: en, 2025, webassembly
+ - Output file size: 23.4 KB
+
+ Generating chapter: fr, 2020, performance
+ - Output file size: 55.2 KB
+
+ Generating chapter: fr, 2019, accessibility
+ - Output file size: 58.0 KB
+
+ Generating chapter: fr, 2019, caching
+ - Output file size: 64.2 KB
+
+ Generating chapter: fr, 2019, cms
+ - Output file size: 61.6 KB
+
+ Generating chapter: fr, 2019, compression
+ - Output file size: 34.2 KB
+
+ Generating chapter: fr, 2019, css
+ - Output file size: 71.4 KB
+
+ Generating chapter: fr, 2019, fonts
+ - Output file size: 50.5 KB
+
+ Generating chapter: fr, 2019, javascript
+ - Output file size: 42.4 KB
+
+ Generating chapter: fr, 2019, markup
+ - Output file size: 40.9 KB
+
+ Generating chapter: fr, 2019, media
+ - Output file size: 61.5 KB
+
+ Generating chapter: fr, 2019, mobile-web
+ - Output file size: 43.0 KB
+
+ Generating chapter: fr, 2019, resource-hints
+ - Output file size: 25.1 KB
+
+ Generating chapter: fr, 2019, seo
+ - Output file size: 51.6 KB
+
+ Generating chapter: fr, 2019, third-parties
+ - Output file size: 40.3 KB
+
+ Generating chapter: fr, 2022, jamstack
+ - Output file size: 50.1 KB
+
+ Generating chapter: fr, 2024, cookies
+ - Output file size: 83.3 KB
+
+ Generating chapter: fr, 2024, markup
+ - Output file size: 64.3 KB
+
+ Generating chapter: ja, 2019, accessibility
+ - Output file size: 58.9 KB
+
+ Generating chapter: ja, 2019, caching
+ - Output file size: 65.2 KB
+
+ Generating chapter: ja, 2019, cdn
+ - Output file size: 92.0 KB
+
+ Generating chapter: ja, 2019, cms
+ - Output file size: 63.1 KB
+
+ Generating chapter: ja, 2019, css
+ - Output file size: 73.2 KB
+
+ Generating chapter: ja, 2019, compression
+ - Output file size: 34.5 KB
+
+ Generating chapter: ja, 2019, ecommerce
+ - Output file size: 55.6 KB
+
+ Generating chapter: ja, 2019, fonts
+ - Output file size: 52.0 KB
+
+ Generating chapter: ja, 2019, http
+ - Output file size: 70.2 KB
+
+ Generating chapter: ja, 2019, javascript
+ - Output file size: 44.8 KB
+
+ Generating chapter: ja, 2019, markup
+ - Output file size: 40.0 KB
+
+ Generating chapter: ja, 2019, media
+ - Output file size: 63.9 KB
+
+ Generating chapter: ja, 2019, mobile-web
+ - Output file size: 44.9 KB
+
+ Generating chapter: ja, 2019, performance
+ - Output file size: 39.8 KB
+
+ Generating chapter: ja, 2019, page-weight
+ - Output file size: 44.9 KB
+
+ Generating chapter: ja, 2019, pwa
+ - Output file size: 29.8 KB
+
+ Generating chapter: ja, 2019, resource-hints
+ - Output file size: 25.6 KB
+
+ Generating chapter: ja, 2019, security
+ - Output file size: 84.3 KB
+
+ Generating chapter: ja, 2019, seo
+ - Output file size: 52.9 KB
+
+ Generating chapter: ja, 2019, third-parties
+ - Output file size: 41.9 KB
+
+ Generating chapter: ja, 2020, accessibility
+ - Output file size: 84.2 KB
+
+ Generating chapter: ja, 2020, caching
+ - Output file size: 106.5 KB
+
+ Generating chapter: ja, 2020, capabilities
+ - Output file size: 58.7 KB
+
+ Generating chapter: ja, 2020, cms
+ - Output file size: 55.1 KB
+
+ Generating chapter: ja, 2020, compression
+ - Output file size: 26.3 KB
+
+ Generating chapter: ja, 2020, ecommerce
+ - Output file size: 70.6 KB
+
+ Generating chapter: ja, 2020, css
+ - Output file size: 222.1 KB
+
+ Generating chapter: ja, 2020, fonts
+ - Output file size: 58.3 KB
+
+ Generating chapter: ja, 2020, http
+ - Output file size: 82.0 KB
+
+ Generating chapter: ja, 2020, javascript
+ - Output file size: 73.1 KB
+
+ Generating chapter: ja, 2020, jamstack
+ - Output file size: 36.6 KB
+
+ Generating chapter: ja, 2020, markup
+ - Output file size: 94.7 KB
+
+ Generating chapter: ja, 2020, media
+ - Output file size: 68.2 KB
+
+ Generating chapter: ja, 2020, mobile-web
+ - Output file size: 52.3 KB
+
+ Generating chapter: ja, 2020, page-weight
+ - Output file size: 25.5 KB
+
+ Generating chapter: ja, 2020, performance
+ - Output file size: 53.6 KB
+
+ Generating chapter: ja, 2020, privacy
+ - Output file size: 27.1 KB
+
+ Generating chapter: ja, 2020, pwa
+ - Output file size: 45.4 KB
+
+ Generating chapter: ja, 2020, resource-hints
+ - Output file size: 56.6 KB
+
+ Generating chapter: ja, 2020, security
+ - Output file size: 124.9 KB
+
+ Generating chapter: ja, 2020, seo
+ - Output file size: 120.4 KB
+
+ Generating chapter: ja, 2020, third-parties
+ - Output file size: 39.4 KB
+
+ Generating chapter: ja, 2021, accessibility
+ - Output file size: 132.4 KB
+
+ Generating chapter: ja, 2021, caching
+ - Output file size: 54.6 KB
+
+ Generating chapter: ja, 2021, capabilities
+ - Output file size: 58.1 KB
+
+ Generating chapter: ja, 2021, cms
+ - Output file size: 66.6 KB
+
+ Generating chapter: ja, 2021, cdn
+ - Output file size: 48.4 KB
+
+ Generating chapter: ja, 2021, compression
+ - Output file size: 31.9 KB
+
+ Generating chapter: ja, 2021, css
+ - Output file size: 152.7 KB
+
+ Generating chapter: ja, 2021, ecommerce
+ - Output file size: 104.1 KB
+
+ Generating chapter: ja, 2021, http
+ - Output file size: 81.2 KB
+
+ Generating chapter: ja, 2021, jamstack
+ - Output file size: 54.3 KB
+
+ Generating chapter: ja, 2021, javascript
+ - Output file size: 79.3 KB
+
+ Generating chapter: ja, 2021, markup
+ - Output file size: 78.6 KB
+
+ Generating chapter: ja, 2021, media
+ - Output file size: 97.6 KB
+
+ Generating chapter: ja, 2021, mobile-web
+ - Output file size: 109.9 KB
+
+ Generating chapter: ja, 2021, page-weight
+ - Output file size: 32.7 KB
+
+ Generating chapter: ja, 2021, privacy
+ - Output file size: 90.4 KB
+
+ Generating chapter: ja, 2021, performance
+ - Output file size: 61.7 KB
+
+ Generating chapter: ja, 2021, pwa
+ - Output file size: 88.9 KB
+
+ Generating chapter: ja, 2021, resource-hints
+ - Output file size: 71.8 KB
+
+ Generating chapter: ja, 2021, security
+ - Output file size: 123.5 KB
+
+ Generating chapter: ja, 2021, seo
+ - Output file size: 79.0 KB
+
+ Generating chapter: ja, 2021, structured-data
+ - Output file size: 71.8 KB
+
+ Generating chapter: ja, 2021, third-parties
+ - Output file size: 80.1 KB
+
+ Generating chapter: ja, 2021, webassembly
+ - Output file size: 57.8 KB
+
+ Generating chapter: ja, 2022, accessibility
+ - Output file size: 107.3 KB
+
+ Generating chapter: ja, 2022, capabilities
+ - Output file size: 42.8 KB
+
+ Generating chapter: ja, 2022, cms
+ - Output file size: 68.0 KB
+
+ Generating chapter: ja, 2022, cdn
+ - Output file size: 49.3 KB
+
+ Generating chapter: ja, 2022, css
+ - Output file size: 133.6 KB
+
+ Generating chapter: ja, 2022, fonts
+ - Output file size: 99.0 KB
+
+ Generating chapter: ja, 2022, http
+ - Output file size: 35.9 KB
+
+ Generating chapter: ja, 2022, interoperability
+ - Output file size: 50.8 KB
+
+ Generating chapter: ja, 2022, jamstack
+ - Output file size: 50.4 KB
+
+ Generating chapter: ja, 2022, javascript
+ - Output file size: 121.8 KB
+
+ Generating chapter: ja, 2022, markup
+ - Output file size: 43.6 KB
+
+ Generating chapter: ja, 2022, media
+ - Output file size: 90.3 KB
+
+ Generating chapter: ja, 2022, mobile-web
+ - Output file size: 73.7 KB
+
+ Generating chapter: ja, 2022, page-weight
+ - Output file size: 50.2 KB
+
+ Generating chapter: ja, 2022, privacy
+ - Output file size: 74.6 KB
+
+ Generating chapter: ja, 2022, performance
+ - Output file size: 121.0 KB
+
+ Generating chapter: ja, 2022, pwa
+ - Output file size: 62.4 KB
+
+ Generating chapter: ja, 2022, security
+ - Output file size: 123.0 KB
+
+ Generating chapter: ja, 2022, seo
+ - Output file size: 84.7 KB
+
+ Generating chapter: ja, 2022, structured-data
+ - Output file size: 86.4 KB
+
+ Generating chapter: ja, 2022, sustainability
+ - Output file size: 124.6 KB
+
+ Generating chapter: ja, 2022, third-parties
+ - Output file size: 62.8 KB
+
+ Generating chapter: ja, 2022, webassembly
+ - Output file size: 25.6 KB
+
+ Generating chapter: ja, 2024, accessibility
+ - Output file size: 141.1 KB
+
+ Generating chapter: ja, 2024, cdn
+ - Output file size: 56.9 KB
+
+ Generating chapter: ja, 2024, cms
+ - Output file size: 92.3 KB
+
+ Generating chapter: ja, 2024, cookies
+ - Output file size: 89.6 KB
+
+ Generating chapter: ja, 2024, ecommerce
+ - Output file size: 45.1 KB
+
+ Generating chapter: ja, 2024, fonts
+ - Output file size: 155.7 KB
+
+ Generating chapter: ja, 2024, http
+ - Output file size: 97.2 KB
+
+ Generating chapter: ja, 2024, jamstack
+ - Output file size: 45.3 KB
+
+ Generating chapter: ja, 2024, javascript
+ - Output file size: 92.8 KB
+
+ Generating chapter: ja, 2024, markup
+ - Output file size: 64.8 KB
+
+ Generating chapter: ja, 2024, media
+ - Output file size: 86.3 KB
+
+ Generating chapter: ja, 2024, page-weight
+ - Output file size: 103.1 KB
+
+ Generating chapter: ja, 2024, performance
+ - Output file size: 108.7 KB
+
+ Generating chapter: ja, 2024, privacy
+ - Output file size: 91.6 KB
+
+ Generating chapter: ja, 2024, security
+ - Output file size: 174.7 KB
+
+ Generating chapter: ja, 2024, structured-data
+ - Output file size: 105.1 KB
+
+ Generating chapter: ja, 2024, seo
+ - Output file size: 157.6 KB
+
+ Generating chapter: ja, 2024, sustainability
+ - Output file size: 209.4 KB
+
+ Generating chapter: ja, 2024, third-parties
+ - Output file size: 27.4 KB
+
+ Generating chapter: ja, 2025, capabilities
+ - Output file size: 36.8 KB
+
+ Generating chapter: ja, 2025, accessibility
+ - Output file size: 152.9 KB
+
+ Generating chapter: ja, 2025, cms
+ - Output file size: 89.8 KB
+
+ Generating chapter: ja, 2025, cookies
+ - Output file size: 62.5 KB
+
+ Generating chapter: ja, 2025, ecommerce
+ - Output file size: 54.9 KB
+
+ Generating chapter: ja, 2025, fonts
+ - Output file size: 156.9 KB
+
+ Generating chapter: ja, 2025, cdn
+ - Output file size: 75.1 KB
+
+ Generating chapter: ja, 2025, generative-ai
+ - Output file size: 62.4 KB
+
+ Generating chapter: ja, 2025, page-weight
+ - Output file size: 178.9 KB
+
+ Generating chapter: ja, 2025, performance
+ - Output file size: 99.1 KB
+
+ Generating chapter: ja, 2025, privacy
+ - Output file size: 55.0 KB
+
+ Generating chapter: ja, 2025, pwa
+ - Output file size: 42.5 KB
+
+ Generating chapter: ja, 2025, security
+ - Output file size: 180.2 KB
+
+ Generating chapter: ja, 2025, third-parties
+ - Output file size: 33.8 KB
+
+ Generating chapter: ja, 2025, seo
+ - Output file size: 175.1 KB
+
+ Generating chapter: ja, 2025, webassembly
+ - Output file size: 27.1 KB
+
+ Generating chapter: nl, 2021, privacy
+ - Output file size: 77.6 KB
+
+ Generating chapter: nl, 2020, caching
+ - Output file size: 92.3 KB
+
+ Generating chapter: nl, 2020, accessibility
+ - Output file size: 75.2 KB
+
+ Generating chapter: nl, 2020, capabilities
+ - Output file size: 52.0 KB
+
+ Generating chapter: nl, 2020, cms
+ - Output file size: 49.3 KB
+
+ Generating chapter: nl, 2020, compression
+ - Output file size: 24.0 KB
+
+ Generating chapter: nl, 2020, ecommerce
+ - Output file size: 60.7 KB
+
+ Generating chapter: nl, 2020, http
+ - Output file size: 72.7 KB
+
+ Generating chapter: nl, 2020, jamstack
+ - Output file size: 33.2 KB
+
+ Generating chapter: nl, 2020, fonts
+ - Output file size: 51.5 KB
+
+ Generating chapter: nl, 2020, javascript
+ - Output file size: 65.7 KB
+
+ Generating chapter: nl, 2020, markup
+ - Output file size: 88.4 KB
+
+ Generating chapter: nl, 2020, media
+ - Output file size: 62.8 KB
+
+ Generating chapter: nl, 2020, mobile-web
+ - Output file size: 44.9 KB
+
+ Generating chapter: nl, 2020, page-weight
+ - Output file size: 22.3 KB
+
+ Generating chapter: nl, 2020, privacy
+ - Output file size: 23.6 KB
+
+ Generating chapter: nl, 2020, pwa
+ - Output file size: 40.4 KB
+
+ Generating chapter: nl, 2020, resource-hints
+ - Output file size: 51.7 KB
+
+ Generating chapter: nl, 2020, security
+ - Output file size: 113.7 KB
+
+ Generating chapter: nl, 2020, third-parties
+ - Output file size: 33.2 KB
+
+ Generating chapter: nl, 2020, performance
+ - Output file size: 48.8 KB
+
+ Generating chapter: nl, 2019, accessibility
+ - Output file size: 52.5 KB
+
+ Generating chapter: pt, 2019, accessibility
+ - Output file size: 51.3 KB
+
+ Generating chapter: pt, 2019, compression
+ - Output file size: 31.9 KB
+
+ Generating chapter: pt, 2019, css
+ - Output file size: 67.3 KB
+
+ Generating chapter: pt, 2019, ecommerce
+ - Output file size: 49.3 KB
+
+ Generating chapter: pt, 2019, http
+ - Output file size: 63.9 KB
+
+ Generating chapter: pt, 2019, javascript
+ - Output file size: 39.0 KB
+
+ Generating chapter: pt, 2019, resource-hints
+ - Output file size: 22.7 KB
+
+ Generating chapter: pt, 2020, css
+ - Output file size: 201.1 KB
+
+ Generating chapter: pt, 2025, accessibility
+ - Output file size: 136.2 KB
+
+ Generating chapter: pt, 2022, capabilities
+ - Output file size: 37.7 KB
+
+ Generating chapter: pt, 2022, cdn
+ - Output file size: 43.7 KB
+
+ Generating chapter: pt, 2022, http
+ - Output file size: 34.0 KB
+
+ Generating chapter: pt, 2022, interoperability
+ - Output file size: 47.6 KB
+
+ Generating chapter: pt, 2022, webassembly
+ - Output file size: 23.1 KB
+
+ Generating chapter: ru, 2020, capabilities
+ - Output file size: 74.5 KB
+
+ Generating chapter: ru, 2020, css
+ - Output file size: 281.7 KB
+
+ Generating chapter: ru, 2021, pwa
+ - Output file size: 110.5 KB
+
+ Generating chapter: ru, 2021, seo
+ - Output file size: 98.9 KB
+
+ Generating chapter: tr, 2025, third-parties
+ - Output file size: 30.2 KB
+
+ Generating chapter: uk, 2020, page-weight
+ - Output file size: 32.0 KB
+
+ Generating chapter: uk, 2020, privacy
+ - Output file size: 31.4 KB
+
+ Generating chapter: it, 2020, compression
+ - Output file size: 24.7 KB
+
+ Generating chapter: it, 2020, css
+ - Output file size: 203.6 KB
+
+ Generating chapter: it, 2020, http
+ - Output file size: 73.5 KB
+
+ Generating chapter: it, 2020, markup
+ - Output file size: 89.1 KB
+
+ Generating chapter: it, 2020, javascript
+ - Output file size: 65.6 KB
+
+ Generating chapter: it, 2020, page-weight
+ - Output file size: 22.7 KB
+
+ Generating chapter: it, 2020, privacy
+ - Output file size: 23.9 KB
+
+ Generating chapter: it, 2020, resource-hints
+ - Output file size: 51.8 KB
+
+ Generating chapter: it, 2020, third-parties
+ - Output file size: 34.6 KB
+
+ Generating chapter: it, 2020, seo
+ - Output file size: 111.0 KB
+
+ Generating chapter: it, 2022, css
+ - Output file size: 129.4 KB
+
+ Generating chapter: it, 2022, fonts
+ - Output file size: 90.9 KB
+
+ Generating chapter: it, 2022, markup
+ - Output file size: 41.6 KB
+
+ Generating chapter: it, 2022, structured-data
+ - Output file size: 83.3 KB
+
+ Generating chapter: zh-CN, 2019, accessibility
+ - Output file size: 43.6 KB
+
+ Generating chapter: zh-CN, 2019, performance
+ - Output file size: 31.1 KB
+
+ Generating chapter: zh-CN, 2020, capabilities
+ - Output file size: 43.8 KB
+
+ Generating chapter: zh-CN, 2020, performance
+ - Output file size: 42.2 KB
+
+ Generating chapter: zh-CN, 2022, pwa
+ - Output file size: 48.8 KB
+
+ Generating chapter: zh-CN, 2022, security
+ - Output file size: 100.7 KB
+
+ Generating chapter: zh-CN, 2022, webassembly
+ - Output file size: 19.4 KB
+
+ Generating chapter: zh-TW, 2020, performance
+ - Output file size: 48.1 KB
+
+ Generating chapter: zh-TW, 2025, cms
+ - Output file size: 64.8 KB
+
+ Generating chapter: es, 2019, css
+ - Output file size: 66.7 KB
+
+ Generating chapter: es, 2019, ecommerce
+ - Output file size: 50.3 KB
+
+ Generating chapter: es, 2019, fonts
+ - Output file size: 46.2 KB
+
+ Generating chapter: es, 2019, markup
+ - Output file size: 37.7 KB
+
+ Generating chapter: es, 2019, javascript
+ - Output file size: 39.3 KB
+
+ Generating chapter: es, 2019, media
+ - Output file size: 58.4 KB
+
+ Generating chapter: es, 2019, performance
+ - Output file size: 36.8 KB
+
+ Generating chapter: es, 2020, ecommerce
+ - Output file size: 63.8 KB
+
+ Generating chapter: es, 2020, http
+ - Output file size: 74.9 KB
+
+ Generating chapter: es, 2020, javascript
+ - Output file size: 66.2 KB
+
+ Generating chapter: es, 2020, seo
+ - Output file size: 110.3 KB
+
+ Generating chapter: es, 2022, privacy
+ - Output file size: 68.5 KB
+
+ Generating chapter: es, 2022, seo
+ - Output file size: 78.6 KB
+
+ Generating featured chapters
+ - Output file size: 980 B
+ - Output file size: 15.3 KB
+ - Output file size: 14.4 KB
+ - Output file size: 14.4 KB
+ - Output file size: 15.3 KB
+ - Output file size: 11.9 KB
+ - Output file size: 9.4 KB
+ - Output file size: 12.5 KB
+ - Output file size: 960 B
+ - Output file size: 917 B
+ - Output file size: 1.4 KB
+ - Output file size: 19.1 KB
+ - Output file size: 17.6 KB
+ - Output file size: 17.3 KB
+ - Output file size: 18.7 KB
+ - Output file size: 14.8 KB
+ - Output file size: 11.8 KB
+ - Output file size: 1.2 KB
+ - Output file size: 14.3 KB
+ - Output file size: 978 B
+ - Output file size: 5.9 KB
+ - Output file size: 972 B
+ - Output file size: 3.6 KB
+ - Output file size: 824 B
+ - Output file size: 2.1 KB
+ - Output file size: 1.8 KB
+ - Output file size: 757 B
+ - Output file size: 2.9 KB
+ - Output file size: 7.8 KB
+ - Output file size: 3.1 KB
+ - Output file size: 1.6 KB
+ - Output file size: 1.4 KB
+ - Output file size: 1.9 KB
+ - Output file size: 913 B
+ - Output file size: 920 B
+ - Output file size: 6.1 KB
+ - Output file size: 3.9 KB
+ - Output file size: 1.8 KB
+
+ Generating ebook: en, 2025
+ - Output file size: 1.3 MB
+
+ Generating ebook: ja, 2025
+ - Output file size: 1.6 MB
+
+ Generating ebook: en, 2020
+ - Output file size: 1.5 MB
+
+ Generating ebook: ja, 2020
+ - Output file size: 1.8 MB
+
+ Generating ebook: en, 2019
+ - Output file size: 1.1 MB
+
+ Generating ebook: ja, 2019
+ - Output file size: 1.2 MB
+
+ Generating ebook: en, 2022
+ - Output file size: 1.7 MB
+
+ Generating ebook: ja, 2022
+ - Output file size: 2.0 MB
+
+ Generating ebook: en, 2021
+ - Output file size: 1.8 MB
+
+ Generating ebook: ja, 2021
+ - Output file size: 2.1 MB
+
+ Generating ebook: en, 2024
+ - Output file size: 1.7 MB
+
+ Generating ebook: ja, 2024
+ - Output file size: 2.1 MB
+
+ Generating web-vitals.js
+
+ Generating sitemap.xml
+ - Output file size: 81.2 KB
+Generating de/rss.xml
+ - Output file size: 489 B
+Generating en/rss.xml
+ - Output file size: 79.8 KB
+Generating es/rss.xml
+ - Output file size: 9.1 KB
+Generating fr/rss.xml
+ - Output file size: 12.0 KB
+Generating hi/rss.xml
+ - Output file size: 489 B
+Generating it/rss.xml
+ - Output file size: 9.7 KB
+Generating ja/rss.xml
+ - Output file size: 88.3 KB
+Generating nl/rss.xml
+ - Output file size: 14.8 KB
+Generating pt/rss.xml
+ - Output file size: 9.6 KB
+Generating ru/rss.xml
+ - Output file size: 3.5 KB
+Generating tr/rss.xml
+ - Output file size: 1.2 KB
+Generating uk/rss.xml
+ - Output file size: 2.1 KB
+Generating zh-CN/rss.xml
+ - Output file size: 4.9 KB
+Generating zh-TW/rss.xml
+ - Output file size: 1.7 KB
+Generating ar/rss.xml
+ - Output file size: 1.4 KB
+Generating pl/rss.xml
+ - Output file size: 489 B
+Running pytest
+
+> almanac.httparchive.org@0.0.1 pytest
+> pytest --cov server --cov-fail-under=100 --cov-report=term-missing -s
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.1, pluggy-1.7.0
+rootdir: /home/runner/work/almanac.httparchive.org/almanac.httparchive.org/src
+plugins: cov-7.1.0, platformdirs-4.16.0
+collected 168 items
+
+server/tests/config_test.py ...........
+server/tests/errors_test.py .....
+server/tests/helpers_test.py ........................................................................
+server/tests/language_test.py .....
+server/tests/routes_test.py ..............................................
+server/tests/validate_test.py .............................
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                            Stmts   Miss  Cover   Missing
+-------------------------------------------------------------
+server/__init__.py                 42      0   100%
+server/config.py                   80      0   100%
+server/csp.py                       1      0   100%
+server/embeds_csp.py                1      0   100%
+server/errors.py                    7      0   100%
+server/feature_policy.py            1      0   100%
+server/helpers.py                 159      0   100%
+server/language.py                 40      0   100%
+server/routes.py                  122      0   100%
+server/search_csp.py                1      0   100%
+server/stories_csp.py               1      0   100%
+server/tests/__init__.py            0      0   100%
+server/tests/config_test.py        37      0   100%
+server/tests/errors_test.py        20      0   100%
+server/tests/helpers_test.py      216      0   100%
+server/tests/language_test.py      11      0   100%
+server/tests/routes_test.py       115      0   100%
+server/tests/validate_test.py      76      0   100%
+server/validate.py                 86      0   100%
+-------------------------------------------------------------
+TOTAL                            1016      0   100%
+Required test coverage of 100% reached. Total coverage: 100.00%
+============================= 168 passed in 9.05s ==============================
+Testing website
+
+> almanac.httparchive.org@0.0.1 test
+> node ./tools/test
+
+ERROR:root:An un-versioned file was used: /static/css/rtl.css
+NoneType: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /ar/2025/ HTTP/1.1" 200 -
+ERROR:root:An un-versioned file was used: /static/css/rtl.css
+NoneType: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /ar/2025/contributors HTTP/1.1" 200 -
+ERROR:root:An un-versioned file was used: /static/css/rtl.css
+NoneType: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /ar/2025/ecommerce HTTP/1.1" 200 -
+ERROR:root:An un-versioned file was used: /static/css/rtl.css
+NoneType: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /ar/2025/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2025/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/2025/table-of-contents HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /de/accessibility-statement HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /en/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /en/2019/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:15] "GET /en/2019/caching HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/cdn HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/compression HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/mobile-web HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/resource-hints HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2019/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/caching HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/capabilities HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/compression HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/jamstack HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/mobile-web HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:16] "GET /en/2020/resource-hints HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2020/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2020/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2020/stories/content-distribution HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2020/stories/content-publishing HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2020/stories/page-content HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2020/stories/user-experience HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2020/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/caching HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/capabilities HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/cdn HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/compression HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/jamstack HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/mobile-web HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/resource-hints HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/structured-data HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:17] "GET /en/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2021/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2021/webassembly HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/capabilities HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/cdn HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/interoperability HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/jamstack HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/mobile-web HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/structured-data HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/sustainability HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2022/webassembly HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2024/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2024/cdn HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2024/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:18] "GET /en/2024/cookies HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/jamstack HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/structured-data HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/sustainability HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2024/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/capabilities HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/cdn HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/cookies HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/generative-ai HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:19] "GET /en/2025/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /en/2025/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /en/2025/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /en/2025/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /en/2025/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /en/2025/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /en/2025/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /en/2025/webassembly HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /en/accessibility-statement HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2019/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2019/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2019/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2019/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2019/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2019/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2019/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2020/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2020/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2020/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2020/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2022/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2022/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/2025/table-of-contents HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /es/accessibility-statement HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /fr/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /fr/2019/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /fr/2019/caching HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:20] "GET /fr/2019/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/compression HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/mobile-web HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/resource-hints HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2019/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2020/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2020/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2022/jamstack HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2024/cookies HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2024/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/2025/table-of-contents HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /fr/accessibility-statement HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2019/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2020/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/2025/table-of-contents HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /hi/accessibility-statement HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /it/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /it/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /it/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /it/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /it/2020/compression HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:21] "GET /it/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2020/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2020/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2020/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2020/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2020/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2020/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2020/resource-hints HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2020/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2020/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2022/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2022/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2022/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2022/structured-data HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /it/2025/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/caching HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/cdn HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/compression HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:22] "GET /ja/2019/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2019/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2019/mobile-web HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2019/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2019/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2019/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2019/resource-hints HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2019/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2019/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2019/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/caching HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/capabilities HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/compression HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/jamstack HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/mobile-web HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/resource-hints HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2020/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2021/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:23] "GET /ja/2021/caching HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/capabilities HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/cdn HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/compression HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/jamstack HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/mobile-web HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/resource-hints HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/structured-data HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2021/webassembly HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2022/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2022/capabilities HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2022/cdn HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2022/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:24] "GET /ja/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/interoperability HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/jamstack HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/mobile-web HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/structured-data HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/sustainability HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2022/webassembly HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2024/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2024/cdn HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2024/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2024/cookies HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2024/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2024/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2024/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2024/jamstack HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2024/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:25] "GET /ja/2024/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2024/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2024/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2024/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2024/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2024/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2024/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2024/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2024/structured-data HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2024/sustainability HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2024/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/capabilities HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/cdn HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/cookies HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/generative-ai HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:26] "GET /ja/2025/webassembly HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /ja/accessibility-statement HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2019/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2019/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/caching HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/capabilities HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/compression HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/fonts HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/jamstack HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/markup HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/media HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/mobile-web HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/resource-hints HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2020/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2021/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/2025/table-of-contents HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /nl/accessibility-statement HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /pl/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /pl/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /pl/2025/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:27] "GET /pt/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2019/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2019/compression HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2019/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2019/ecommerce HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2019/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2019/javascript HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2019/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2019/resource-hints HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2020/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2022/capabilities HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2022/cdn HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2022/http HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2022/interoperability HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2022/webassembly HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2025/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /pt/2025/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /ru/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /ru/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /ru/2019/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /ru/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /ru/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /ru/2020/capabilities HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:28] "GET /ru/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2020/css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2020/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2021/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2021/seo HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2024/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /ru/2025/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2025/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /tr/2025/third-parties HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2020/page-weight HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2020/privacy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /uk/2025/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /zh-CN/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:29] "GET /zh-CN/2019/accessibility HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2019/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2019/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2020/capabilities HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2020/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2020/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2022/pwa HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2022/security HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2022/webassembly HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/2025/table-of-contents HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-CN/accessibility-statement HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2019/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2019/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2019/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2020/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2020/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2020/methodology HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2020/performance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2020/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2021/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2021/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2021/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2022/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2022/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2022/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2024/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2024/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2024/table-of-contents HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2025/ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2025/cms HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2025/contributors HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /zh-TW/2025/table-of-contents HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /de/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /en/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /es/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /fr/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /hi/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:30] "GET /it/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:31] "GET /ja/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:31] "GET /nl/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:31] "GET /pt/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:31] "GET /ru/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:31] "GET /tr/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:31] "GET /uk/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:31] "GET /zh-CN/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:31] "GET /zh-TW/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:31] "GET /ar/rss.xml HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:31] "GET /pl/rss.xml HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:32] "GET /en/2019/ebook HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:33] "GET /ja/2019/ebook HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:34] "GET /en/2020/ebook HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:35] "GET /ja/2020/ebook HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:36] "GET /en/2021/ebook HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:38] "GET /ja/2021/ebook HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:39] "GET /en/2022/ebook HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:41] "GET /ja/2022/ebook HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:42] "GET /en/2024/ebook HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:43] "GET /ja/2024/ebook HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:44] "GET /en/2025/ebook HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ja/2025/ebook HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /de/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /en/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /es/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /fr/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /hi/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /it/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ja/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /nl/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /pt/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ru/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /tr/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /uk/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /zh-CN/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /zh-TW/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /de/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /en/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /es/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /fr/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /hi/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /it/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ja/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /nl/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /pt/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ru/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /tr/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /uk/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /zh-CN/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /zh-TW/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /de/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /en/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /es/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /fr/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /hi/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /it/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ja/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /nl/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /pt/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ru/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /tr/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /uk/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /zh-CN/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /zh-TW/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /de/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /en/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /es/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /fr/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /hi/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /it/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ja/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /nl/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /pt/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ru/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /tr/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /uk/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /zh-CN/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /zh-TW/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /de/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /en/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /es/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /fr/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /hi/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /it/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ja/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /nl/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /pt/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ru/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /tr/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /uk/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /zh-CN/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /zh-TW/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+ERROR:root:An un-versioned file was used: /static/css/rtl.css
+NoneType: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ar/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /de/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /en/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /es/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /fr/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /hi/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /it/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:45] "GET /ja/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "GET /nl/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "GET /pl/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "GET /pt/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "GET /ru/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "GET /tr/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "GET /uk/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "GET /zh-CN/search HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "GET /zh-TW/search HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "GET /sitemap.xml HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "GET /robots.txt HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "GET /favicon.ico HTTP/1.1" 200 -
+DEBUG:root:Defaulting the year to: None
+DEBUG:root:Trying to extract Accept-Language header.
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET / HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /de/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /en/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /es/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /fr/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /hi/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /it/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ja/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /nl/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /pt/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ru/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /tr/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /uk/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-CN/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-TW/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /de/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /en/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /es/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /fr/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /hi/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /it/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ja/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /nl/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /pt/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ru/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /tr/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /uk/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-CN/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-TW/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /de/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /en/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /es/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /fr/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /hi/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /it/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ja/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /nl/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /pt/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ru/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /tr/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /uk/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-CN/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-TW/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /de/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /en/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /es/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /fr/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /hi/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /it/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ja/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /nl/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /pt/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ru/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /tr/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /uk/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-CN/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-TW/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /de/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /en/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /es/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /fr/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /hi/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /it/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ja/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /nl/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /pt/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ru/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /tr/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /uk/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-CN/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-TW/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ar/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /de/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /en/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /es/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /fr/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /hi/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /it/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ja/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /nl/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /pl/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /pt/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /ru/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /tr/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /uk/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-CN/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-TW/ HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zz HTTP/1.1[0m" 308 -
+DEBUG:root:Defaulting the year to: None
+DEBUG:root:Unsupported language set: zh.
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+DEBUG:root:Unsupported language set: zh-HANT.
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-HANT/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+DEBUG:root:Unsupported language set: zh-CHT.
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-CHT/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+DEBUG:root:Unsupported language set: zh-hans.
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /zh-hans/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+DEBUG:root:Unsupported language set: en-GB.
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /en-GB/ HTTP/1.1[0m" 302 -
+DEBUG:root:Defaulting the year to: None
+DEBUG:root:Unsupported language set: EN.
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /EN/ HTTP/1.1[0m" 302 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /de/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /en/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /es/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /fr/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /hi/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /it/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ja/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /nl/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /pt/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ru/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /tr/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /uk/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zh-CN/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zh-TW/2019/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /de/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /en/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /es/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /fr/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /hi/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /it/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ja/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /nl/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /pt/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ru/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /tr/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /uk/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zh-CN/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zh-TW/2020/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /de/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /en/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /es/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /fr/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /hi/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /it/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ja/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /nl/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /pt/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ru/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /tr/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /uk/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zh-CN/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zh-TW/2021/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /de/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /en/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /es/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /fr/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /hi/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /it/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ja/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /nl/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /pt/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ru/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /tr/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /uk/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zh-CN/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zh-TW/2022/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /de/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /en/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /es/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /fr/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /hi/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /it/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ja/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /nl/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /pt/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ru/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /tr/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /uk/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zh-CN/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zh-TW/2024/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+ERROR:root:An un-versioned file was used: /static/css/rtl.css
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/almanac.httparchive.org/almanac.httparchive.org/src/server/validate.py", line 58, in decorated_function
+    validated_chapter = validate_chapter(chapter, year)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/almanac.httparchive.org/almanac.httparchive.org/src/server/validate.py", line 93, in validate_chapter
+    abort(404, "Unsupported chapter requested")
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/flask/helpers.py", line 291, in abort
+    current_app.aborter(code, *args, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/werkzeug/exceptions.py", line 887, in __call__
+    raise self.mapping[code](*args, **kwargs)
+werkzeug.exceptions.NotFound: 404 Not Found: Unsupported chapter requested
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ar/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /de/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /en/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /es/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /fr/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /hi/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /it/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ja/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /nl/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /pl/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /pt/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /ru/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /tr/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /uk/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zh-CN/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported chapter requested: random
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zh-TW/2025/random HTTP/1.1[0m" 404 -
+DEBUG:root:Defaulting the year to: None
+DEBUG:root:Unsupported language set: zz.
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zz/ HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported year requested: 2018
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /zz/2018/ HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported year requested: 2018
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /en/2018/ HTTP/1.1[0m" 404 -
+DEBUG:root:Defaulting the year to: None
+DEBUG:root:Unsupported language set: base.
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /base/ HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[32mGET /base/methodology HTTP/1.1[0m" 308 -
+DEBUG:root:Unsupported year requested: methodology
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /base/methodology/ HTTP/1.1[0m" 404 -
+DEBUG:root:Unsupported language set: base.
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2026 01:30:46] "[33mGET /base/2019/methodology/ HTTP/1.1[0m" 404 -
+Passes: 945 Failures: 0
+Website started successfully
+their script ended with 0
